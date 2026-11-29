@@ -1,0 +1,129 @@
+.page-content.motion-sobre {
+    --sb-text: #e9eff9;
+    --sb-muted: #a8b7ce;
+    --sb-accent: #5cc8ff;
+    --sb-panel: rgba(8, 16, 34, 0.74);
+    --sb-border: rgba(130, 175, 230, 0.18);
+
+    width: min(960px, calc(100% - 3rem));
+    margin: 0 auto;
+    padding-bottom: 5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    color: var(--sb-text);
+}
+
+.motion-sobre .section {
+    margin: 0;
+    padding: 2.25rem 2.5rem;
+    background: var(--sb-panel);
+    border: 1px solid var(--sb-border);
+    border-radius: 14px;
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.motion-sobre .sobre-intro {
+    padding-block: 2.75rem;
+    border-left: 3px solid var(--sb-accent);
+}
+
+.motion-sobre h1 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(2rem, 4.5vw, 2.9rem);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.1;
+}
+
+.motion-sobre #p1 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: var(--sb-muted);
+}
+
+.motion-sobre h2 {
+    margin: 0 0 1.5rem;
+    padding-bottom: 0.9rem;
+    font-size: 1.55rem;
+    font-weight: 600;
+    border-bottom: 1px solid var(--sb-border);
+}
+
+.motion-sobre .section p {
+    max-width: 70ch;
+    margin: 0 0 1.1rem;
+    line-height: 1.75;
+    color: var(--sb-text);
+}
+
+.motion-sobre .section p:last-child {
+    margin-bottom: 0;
+}
+
+.motion-sobre .cl-accordion {
+    width: 100%;
+    max-width: none;
+    margin: 2.25rem 0 0;
+}
+
+.motion-sobre .cl-accordion p {
+    max-width: none;
+    color: var(--sb-muted);
+}
+
+.motion-sobre .android-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    margin-top: 1.75rem;
+}
+
+.motion-sobre .android-card {
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--sb-border);
+    border-radius: 10px;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.motion-sobre .android-card:hover {
+    border-color: var(--sb-accent);
+    background: rgba(92, 200, 255, 0.07);
+}
+
+.motion-sobre .android-card h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.motion-sobre .android-card .android-role {
+    margin: 0 0 0.9rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--sb-accent);
+}
+
+.motion-sobre .android-card p:last-child {
+    color: var(--sb-muted);
+    line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+    .page-content.motion-sobre {
+        width: calc(100% - 2rem);
+        gap: 1.25rem;
+    }
+
+    .motion-sobre .section {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .motion-sobre .sobre-intro {
+        padding-block: 2rem;
+    }
+}
