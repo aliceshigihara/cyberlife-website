@@ -1,0 +1,9 @@
+Alice Shigihara - Desenvolvimento Web
+
+[https://cyberlife-enterprise.aliceshigihara.workers.dev/]:
+
+mudanças que eu fiz hoje dia 28:
+- adição do background em Contatos (tradução do código de React para javascript e css)
+- adição do background em Sobre (também foi traduzido de React -> JS e CSS)
+- Correção da caixinha de fomrulário em Contatos
+- Corrigido bug das fotos
