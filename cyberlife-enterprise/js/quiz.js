@@ -46,7 +46,7 @@ const QUESTIONS = [
   { q:'Sua música de entrada no mundo seria…', o:[
     ['Orquestra épica com coro e trovões.',[3,1,0,0,0,0,0]],['Jazz suspeito e piano de filme noir.',[0,3,0,0,0,0,1]],
     ['Uma canção suave de ninar.',[0,0,3,0,0,1,0]],['Qualquer uma, desde que tenha graves absurdos.',[0,0,0,3,0,0,0]]]},
-  { q:'Última: ganhou 1 milhão. O primeiro passo?', o:[
+  { q:'Ganhou 1 milhão. O primeiro passo?', o:[
     ['Financiar uma causa que mude a sociedade.',[3,0,1,0,0,0,0]],['Contratar a melhor equipe de investigação.',[0,3,0,0,0,0,1]],
     ['Abrir um restaurante e servir todo mundo.',[0,0,1,0,3,0,0]],['Comprar uma rede, um sítio e ninguém me acha.',[0,0,0,1,0,3,0]]]},
     {q:'Qual é o seu maior medo?', o:[
