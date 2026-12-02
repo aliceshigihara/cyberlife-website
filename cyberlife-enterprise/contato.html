@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/gooey-navbar.css">
     <script src="js/gooey-navbar.js" defer></script>
+    <script src="js/slow-scroll.js" defer></script>
     <script src="js/gradient-ascii.js" defer></script>
 </head>
 <body class="contact-page">
@@ -66,7 +67,20 @@
     </footer>
     <script src="js/script.js"></script>
     <script>
-    (()=>{const q=new URLSearchParams(location.search),plan=q.get('plano'),value=Number(q.get('valor'));if(['mensal','anual'].includes(plan)&&Number.isFinite(value)&&value>0){document.getElementById('message').value=`Gostaria de solicitar informações sobre a contratação de um androide no plano ${plan}, com orçamento de ${value.toLocaleString('pt-BR',{style:'currency',currency:'BRL'})}.`;}})();
+        (() => {
+            const query = new URLSearchParams(location.search);
+            const plan = query.get('plano');
+            const value = Number(query.get('valor'));
+            const model = query.get('modelo')?.trim();
+            const message = document.getElementById('message');
+
+            if (['mensal', 'anual'].includes(plan) && Number.isFinite(value) && value > 0) {
+                const budget = value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+                message.value = `Gostaria de solicitar informações sobre a contratação de um androide no plano ${plan}, com orçamento de ${budget}.`;
+            } else if (model) {
+                message.value = `Gostaria de saber mais sobre a disponibilidade do androide ${model}.`;
+            }
+        })();
     </script>
 </body>
 </html>

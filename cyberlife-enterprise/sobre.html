@@ -3,16 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre</title>
+    <title>Sobre | CyberLife</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/gooey-navbar.css">
     <script src="js/gooey-navbar.js" defer></script>
+    <script src="js/slow-scroll.js" defer></script>
     <link rel="stylesheet" href="css/motion-components.css">
     <script src="js/motion-components.js" defer></script>
     <link rel="stylesheet" href="css/spectral-tiles.css">
+    <link rel="stylesheet" href="css/about.css">
     <script src="js/spectral-tiles.js" defer></script>
 </head>
-<body>
+<body class="about-page">
     <div class="spectral-tiles" aria-hidden="true">
         <canvas></canvas>
     </div>
@@ -30,27 +32,72 @@
         </nav>
     </header>
 
-    <main class="page-content motion-sobre">
-        <section class="section">
-            <h1 id="h1cybe">CYBERLIFE</h1>
-            <p id="p1">Designed by CyberLife, Assembled in Detroit.</p>
-        </section>
-        <section class="section">
-            <h2 id="h2cybe">Sobre a CyberLife</h2>
+    <main class="about-content">
+        <header class="about-hero">
+            <div>
+                <p class="about-kicker">DETROIT: BECOME HUMAN <span aria-hidden="true">/</span> 2038</p>
+                <h1>CyberLife</h1>
+                <p class="about-tagline" lang="en">Designed by CyberLife, Assembled in Detroit.</p>
+            </div>
+            <dl class="about-profile">
+                <div>
+                    <dt>Sede</dt>
+                    <dd>Detroit, EUA</dd>
+                </div>
+                <div>
+                    <dt>Fundador</dt>
+                    <dd>Elijah Kamski</dd>
+                </div>
+            </dl>
+        </header>
 
-            <p id="p2"> A CyberLife é uma empresa de tecnologia fundada por Elijah Kamski, especializada no desenvolvimento e na fabricação de androides com inteligência artificial avançada.
+        <div class="about-panel">
+            <section class="about-overview" aria-labelledby="sobre-titulo">
+                <p class="about-kicker">PERFIL CORPORATIVO</p>
+                <h2 id="sobre-titulo">Sobre a CyberLife</h2>
+                <p>Fundada por Elijah Kamski, a CyberLife desenvolve e fabrica androides com inteligência artificial avançada.</p>
+                <p>Com sede em Detroit, a empresa cria modelos para assistência doméstica, educação, medicina, segurança pública e aplicações militares. Suas pesquisas em inteligência artificial e biocomponentes a tornaram uma das empresas mais influentes e valiosas do mundo.</p>
+                <a class="about-link" href="servicos.html">Conheça os androides <span aria-hidden="true">↗</span></a>
+            </section>
 
-Com sede em Detroit, nos Estados Unidos, a empresa revolucionou diversos setores da sociedade, desenvolvendo androides destinados a atividades domésticas, educação, medicina, segurança pública e aplicações militares.
-
-Por meio de suas pesquisas em inteligência artificial e biocomponentes, a CyberLife tornou-se uma das empresas mais influentes e valiosas do mundo.</p>
-
-<div class="cl-accordion" aria-label="Conheça a CyberLife">
-<section class="cl-accordion-item"><h3><button type="button" id="cl-acc-btn-0" aria-expanded="false" aria-controls="cl-acc-0"><span>Nossa história</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="cl-accordion-panel" id="cl-acc-0" role="region" aria-labelledby="cl-acc-btn-0" inert><div><p>Fundada por Elijah Kamski em Detroit, a CyberLife desenvolveu androides para integrar a inteligência artificial à vida cotidiana.</p></div></div></section>
-<section class="cl-accordion-item"><h3><button type="button" id="cl-acc-btn-1" aria-expanded="false" aria-controls="cl-acc-1"><span>Pesquisa e inovação</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="cl-accordion-panel" id="cl-acc-1" role="region" aria-labelledby="cl-acc-btn-1" inert><div><p>Nossas pesquisas em inteligência artificial e biocomponentes permitem desenvolver modelos especializados para diferentes necessidades.</p></div></div></section>
-<section class="cl-accordion-item"><h3><button type="button" id="cl-acc-btn-2" aria-expanded="false" aria-controls="cl-acc-2"><span>Áreas de atuação</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="cl-accordion-panel" id="cl-acc-2" role="region" aria-labelledby="cl-acc-btn-2" inert><div><p>Da assistência doméstica à educação, medicina e segurança pública, nossos androides oferecem soluções para diversos setores.</p></div></div></section>
-<section class="cl-accordion-item"><h3><button type="button" id="cl-acc-btn-3" aria-expanded="false" aria-controls="cl-acc-3"><span>Nossa visão de futuro</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="cl-accordion-panel" id="cl-acc-3" role="region" aria-labelledby="cl-acc-btn-3" inert><div><p>Exploramos novas possibilidades de convivência entre humanos e tecnologia, com foco em inovação e assistência personalizada.</p></div></div></section>
-</div>
-        </section>
+            <section class="about-details" aria-labelledby="sobre-detalhes">
+                <h2 id="sobre-detalhes">Conheça a empresa</h2>
+                <div class="cl-accordion">
+                    <section class="cl-accordion-item">
+                        <h3><button type="button" id="cl-acc-btn-0" aria-expanded="false" aria-controls="cl-acc-0">
+                            <span class="about-index" aria-hidden="true">01</span> Nossa história
+                        </button></h3>
+                        <div class="cl-accordion-panel" id="cl-acc-0" role="region" aria-labelledby="cl-acc-btn-0" inert>
+                            <div><p>Fundada por Elijah Kamski em Detroit, a CyberLife desenvolveu androides para integrar a inteligência artificial à vida cotidiana.</p></div>
+                        </div>
+                    </section>
+                    <section class="cl-accordion-item">
+                        <h3><button type="button" id="cl-acc-btn-1" aria-expanded="false" aria-controls="cl-acc-1">
+                            <span class="about-index" aria-hidden="true">02</span> Pesquisa e inovação
+                        </button></h3>
+                        <div class="cl-accordion-panel" id="cl-acc-1" role="region" aria-labelledby="cl-acc-btn-1" inert>
+                            <div><p>Nossas pesquisas em inteligência artificial e biocomponentes permitem desenvolver modelos especializados para diferentes necessidades.</p></div>
+                        </div>
+                    </section>
+                    <section class="cl-accordion-item">
+                        <h3><button type="button" id="cl-acc-btn-2" aria-expanded="false" aria-controls="cl-acc-2">
+                            <span class="about-index" aria-hidden="true">03</span> Áreas de atuação
+                        </button></h3>
+                        <div class="cl-accordion-panel" id="cl-acc-2" role="region" aria-labelledby="cl-acc-btn-2" inert>
+                            <div><p>Da assistência doméstica à educação, medicina e segurança pública, nossos androides oferecem soluções para diversos setores.</p></div>
+                        </div>
+                    </section>
+                    <section class="cl-accordion-item">
+                        <h3><button type="button" id="cl-acc-btn-3" aria-expanded="false" aria-controls="cl-acc-3">
+                            <span class="about-index" aria-hidden="true">04</span> Nossa visão de futuro
+                        </button></h3>
+                        <div class="cl-accordion-panel" id="cl-acc-3" role="region" aria-labelledby="cl-acc-btn-3" inert>
+                            <div><p>Exploramos novas possibilidades de convivência entre humanos e tecnologia, com foco em inovação e assistência personalizada.</p></div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </div>
     </main>
 
     <footer class="site-footer">

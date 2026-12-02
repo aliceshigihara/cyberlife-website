@@ -29,9 +29,3 @@
         linear-gradient(180deg, #05070eb3, #05070e14 36%, transparent 75%, #05070e73),
         radial-gradient(ellipse at 50% 47%, #03060c59, transparent 62%);
 }
-
-.motion-sobre .section > p,
-.motion-sobre .section > h1,
-.motion-sobre .section > h2 {
-    text-shadow: 0 1px 5px #030711, 0 2px 14px #030711;
-}

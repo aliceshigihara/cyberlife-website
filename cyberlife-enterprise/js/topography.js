@@ -3,12 +3,11 @@
 (() => {
   const canvas = document.querySelector('#topography-home');
   if (!canvas) return;
-  const section = canvas.closest('.landing-details');
-  const reveal = section.querySelector('.landing-reveal');
+  const section = canvas.closest('.contract-chapter-benefits');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const gl = canvas.getContext('webgl2', {alpha: true, antialias: false});
   const clamp = x => Math.max(0, Math.min(1, x));
-  let visible = false, raf = 0, time = 0, last = 0, scroll = 0, fade = 1;
+  let visible = false, raf = 0, time = 0, last = 0, scroll = 0;
   let mouse = [0.5, 0.5], target = [0.5, 0.5], hover = 0, active = 0, click = [-10,-10], clickTime = -20;
   let program, uniforms;
   const vertex = `#version 300 es
@@ -55,9 +54,9 @@
     } catch(error) { console.warn('Topography:',error); program=null; }
   }
   function resize(){const r=canvas.getBoundingClientRect(); const scale=Math.min(devicePixelRatio||1,1.5,1600/Math.max(1,r.width)); canvas.width=Math.max(1,Math.round(r.width*scale)); canvas.height=Math.max(1,Math.round(r.height*scale)); if(gl)gl.viewport(0,0,canvas.width,canvas.height); request();}
-  function updateScroll(){const r=section.getBoundingClientRect(), vh=innerHeight; scroll=clamp((vh-r.top)/(vh+r.height)); fade=clamp((vh-r.top)/(vh*.65)); request();}
+  function updateScroll(){const r=section.getBoundingClientRect(), vh=innerHeight; scroll=clamp((vh-r.top)/(vh+r.height)); if(visible)request();}
   function request(){if(!raf)raf=requestAnimationFrame(draw);}
-  function draw(now){raf=0; const dt=last?Math.min(.05,(now-last)/1000):0; last=now; if(!reduced.matches)time+=dt; const opacity=reduced.matches?1:fade*fade*(3-2*fade); section.style.setProperty('--topography-opacity',opacity); reveal.style.setProperty('--reveal-opacity',opacity); reveal.style.setProperty('--reveal-offset',`${(1-opacity)*42}px`); mouse=mouse.map((v,i)=>v+(target[i]-v)*.08); hover+=(active-hover)*.06;
+  function draw(now){raf=0; const dt=last?Math.min(.05,(now-last)/1000):0; last=now; if(!reduced.matches)time+=dt; mouse=mouse.map((v,i)=>v+(target[i]-v)*.08); hover+=(active-hover)*.06;
     if(program){gl.useProgram(program);gl.uniform2f(uniforms.resolution,canvas.width,canvas.height);gl.uniform2fv(uniforms.mouse,mouse);gl.uniform2fv(uniforms.pulse,click);gl.uniform1f(uniforms.time,time);gl.uniform1f(uniforms.travel,reduced.matches?0:scroll);gl.uniform1f(uniforms.hover,reduced.matches?0:hover);gl.uniform1f(uniforms.age,time-clickTime);gl.drawArrays(gl.TRIANGLES,0,3);}
     if(visible&&!document.hidden&&!reduced.matches)request();else last=0;
   }

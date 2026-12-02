@@ -16,6 +16,17 @@ SEÇÃO 1: RESET CSS
 */
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+input, textarea, [contenteditable="true"] {
+    -webkit-user-select: text;
+    user-select: text;
+}
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 20px;
@@ -418,14 +429,9 @@ SEÇÃO 5: RESPONSIVIDADE
 .landing-intro { position: relative; isolation: isolate; min-height: 100vh; min-height: 100svh; }
 .landing-intro .magic-rings { position: absolute; }
 .landing-hero-content { position: relative; z-index: 1; }
-.landing-details { position: relative; isolation: isolate; min-height: 115vh; display: grid; align-items: center; overflow: hidden; background: #08152f; color: #e0efff; }
+.landing-details { background: #08152f; color: #e0efff; }
 .landing-details h2, .landing-details h3 { color: #e0efff; }
-.topography-backdrop { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(ellipse at 50% 65%, #10294b, #08152f 75%); }
-.topography-backdrop canvas { position: absolute; width: 100%; height: 100%; inset: 0; display: block; opacity: var(--topography-opacity, 1); }
-.landing-details::before { content: ''; position: absolute; inset: 0 0 auto; height: 24vh; background: linear-gradient(#08152f, transparent); pointer-events: none; z-index: 0; }
-.landing-reveal { position: relative; opacity: var(--reveal-opacity, 1); transform: translateY(var(--reveal-offset, 0px)); }
 .landing-page .site-footer { background: #08152f; }
-@media (prefers-reduced-motion: reduce) { .landing-reveal { opacity: 1; transform: none; } .topography-backdrop canvas { opacity: 1; } }
 
 /* Shared brand mark: use the existing transparent asset. */
 .site-header .logo img { width: clamp(100px, 12vw, 180px); height: auto; object-fit: contain; filter: brightness(0) invert(1); }

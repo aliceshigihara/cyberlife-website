@@ -92,33 +92,53 @@
     </section>
 
     <main class="landing-details">
-        <div class="topography-backdrop" aria-hidden="true"><canvas id="topography-home"></canvas></div>
-        <div class="landing-reveal">
-        <section class="contract-section" aria-labelledby="why-title">
-            <span class="contract-kicker">CYBERLIFE / 01</span>
-            <h2 id="why-title">Por que contratar um Androide?</h2>
-            <div class="rolling" aria-label="Motivos para contratar um androide" tabindex="0" aria-roledescription="carrossel">
-                <div class="roll-device"><button type="button" data-device="desktop" aria-pressed="true">Desktop</button><button type="button" data-device="mobile" aria-pressed="false">Mobile</button></div><div class="rolling-stage"></div>
-                <div class="rolling-controls"><button type="button" data-prev aria-label="Anterior">←</button><div class="rolling-dots"></div><button type="button" data-next aria-label="Próximo">→</button><button type="button" data-pause aria-label="Pausar reprodução automática">Ⅱ</button></div>
-            </div>
-        </section>
-        <section class="contract-section" aria-labelledby="info-title">
-            <span class="contract-kicker">CYBERLIFE / 02</span>
-            <h2 id="info-title">Informações Adicionais</h2>
-            <div class="contract-paywall">
-                
-                <h3>Escolha seu valor.<br>O futuro se adapta a você.</h3>
-                <div class="pay-segments" role="group" aria-label="Período de contratação"><span class="pay-pill"></span><button type="button" aria-pressed="true" data-plan="0">Mensal</button><button type="button" aria-pressed="false" data-plan="1">Anual</button></div>
-                <div class="pay-amount" aria-live="polite"><span class="pay-currency">R$</span><span class="pay-digits">1.500</span><span class="pay-period">/mês</span></div>
-                <div class="pay-slider" role="slider" tabindex="0" aria-label="Valor da contratação" aria-valuemin="0" aria-valuemax="4" aria-valuenow="3"><div class="pay-track"></div><div class="pay-fill"></div><div class="pay-ticks" aria-hidden="true"></div><div class="pay-thumb" aria-hidden="true"><i></i></div></div>
-                <div class="pay-caption" aria-live="polite">Assistência inteligente para sua rotina.</div>
-                <a class="pay-cta" href="contato.html">Solicitar contratação <span aria-hidden="true">→</span></a>
-                <small>Simulação fictícia · Nenhuma cobrança será realizada.</small>
+        <div class="contract-chapter contract-chapter-benefits">
+            <div class="topography-backdrop" aria-hidden="true"><canvas id="topography-home"></canvas></div>
+            <section class="contract-section" aria-labelledby="why-title" data-contract-reveal>
+                <span class="contract-kicker">CYBERLIFE / 01</span>
+                <h2 id="why-title">Por que contratar um Androide?</h2>
+                <div class="rolling" aria-label="Motivos para contratar um androide" tabindex="0" aria-roledescription="carrossel">
+                    <div class="roll-device"><button type="button" data-device="desktop" aria-pressed="true">Desktop</button><button type="button" data-device="mobile" aria-pressed="false">Mobile</button></div><div class="rolling-stage"></div>
+                    <div class="rolling-controls"><button type="button" data-prev aria-label="Anterior">←</button><div class="rolling-dots"></div><button type="button" data-next aria-label="Próximo">→</button><button type="button" data-pause aria-label="Pausar reprodução automática">Ⅱ</button></div>
+                </div>
+            </section>
+        </div>
+        <div class="contract-chapter contract-chapter-plans">
+        <section class="contract-section contract-plans" aria-labelledby="info-title">
+            <div class="contract-plan-layout" data-contract-reveal>
+                <div class="contract-plan-intro">
+                    <span class="contract-kicker">CYBERLIFE / PLANOS</span>
+                    <h2 id="info-title">Configure sua assistência.</h2>
+                    <p>Escolha o nível de assistência para sua rotina e compare os valores mensais e anuais.</p>
+                    <div class="contract-annual-note">
+                        <strong>Plano anual</strong>
+                        <span>12 meses de assistência pelo valor de 10 mensalidades.</span>
+                    </div>
+                </div>
+                <div class="contract-paywall">
+                    <h3>Simule seu plano</h3>
+                    <div class="pay-segments" role="group" aria-label="Período de contratação">
+                        <span class="pay-pill" aria-hidden="true"></span>
+                        <button type="button" aria-pressed="true" data-plan="0">Mensal</button>
+                        <button type="button" aria-pressed="false" data-plan="1">Anual</button>
+                    </div>
+                    <div class="pay-amount" aria-live="polite" aria-atomic="true">
+                        <span class="pay-currency">R$</span><span class="pay-digits">2.000</span><span class="pay-period">/mês</span>
+                    </div>
+                    <div class="pay-choice">
+                        <span class="pay-label" id="pay-level">Nível de assistência</span>
+                        <div class="pay-slider" role="slider" tabindex="0" aria-labelledby="pay-level" aria-valuemin="0" aria-valuemax="4" aria-valuenow="3" aria-valuetext="R$ 2.000 por mês">
+                            <div class="pay-track"></div><div class="pay-fill"></div><div class="pay-ticks" aria-hidden="true"></div><div class="pay-thumb" aria-hidden="true"><i></i></div>
+                        </div>
+                        <div class="pay-endpoints" aria-hidden="true"><span>Essencial</span><span>Completa</span></div>
+                    </div>
+                    <div class="pay-caption" aria-live="polite">Assistência inteligente para sua rotina.</div>
+                    <a class="pay-cta" href="contato.html?plano=mensal&amp;valor=2000">Solicitar contratação <span aria-hidden="true">→</span></a>
+                    <small>Simulação fictícia. Nenhuma cobrança será realizada.</small>
+                </div>
             </div>
         </section>
         </div>
-
-
     </main>
 
     <footer class="site-footer">
@@ -127,10 +147,10 @@
 
     <script src="js/magic-rings.js"></script>
     <script src="js/topography.js" defer></script>
+    <script src="js/slow-scroll.js" defer></script>
     <script src="js/bento.js" defer></script>
     <script src="js/text-pressure.js" defer></script>
     <script src="js/magic-rings.js"></script>
-    <script src="js/topography.js" defer></script>
     <script src="js/bento.js" defer></script>
     <script src="js/text-pressure.js" defer></script>
     <script src="js/quiz-bg.js" defer></script>
